@@ -1,0 +1,30 @@
+config:
+  target: "http://localhost:8080"
+  http:
+    pool: 50
+    timeout: 10
+  phases:
+    - duration: 30           # 1단계: 30초 동안 초당 500명까지 부하 증가
+      arrivalRate: 50
+      rampTo: 500
+      name: "Ramp up"
+    - duration: 30
+      arrivalRate: 500
+      rampTo: 3000
+      name: "Full load"
+  
+  payload:
+    #path: "memberId.csv"        # CSV 파일 경로
+    path: "member.csv"        # CSV 파일 경로
+    fields:
+      - "MEMBER_ID"
+      - "AGE"
+      - "NAME"
+    order: "random"          # 핵심: 데이터를 순서대로가 아닌 랜덤하게 선택
+    skipHeader: true         # CSV의 첫 번째 줄(헤더)은 건너뜀
+
+scenarios:
+  - flow:
+      - get:
+          url: "/members/{{ NAME }}" # CSV에서 가져온 name 변수 사용
+          

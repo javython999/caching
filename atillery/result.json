@@ -1,0 +1,175 @@
+{
+  "aggregate": {
+    "counters": {
+      "vusers.created_by_name.0": 60750,
+      "vusers.created": 60750,
+      "http.requests": 60750,
+      "plugins.metrics-by-endpoint./members/{{ name }}.errors.ECONNREFUSED": 60749,
+      "errors.ECONNREFUSED": 60749,
+      "vusers.failed": 60750,
+      "plugins.metrics-by-endpoint./members/{{ name }}.errors.HPE_INVALID_CONSTANT": 1,
+      "errors.HPE_INVALID_CONSTANT": 1
+    },
+    "rates": {
+      "http.request_rate": 1174
+    },
+    "firstCounterAt": 1764230552046,
+    "lastCounterAt": 1764230613145,
+    "firstMetricAt": 1764230552046,
+    "lastMetricAt": 1764230613145,
+    "period": 1764230610000,
+    "summaries": {},
+    "histograms": {}
+  },
+  "intermediate": [
+    {
+      "counters": {
+        "vusers.created_by_name.0": 785,
+        "vusers.created": 785,
+        "http.requests": 785,
+        "plugins.metrics-by-endpoint./members/{{ name }}.errors.ECONNREFUSED": 785,
+        "errors.ECONNREFUSED": 785,
+        "vusers.failed": 785
+      },
+      "rates": {
+        "http.request_rate": 105
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1764230552046,
+      "lastCounterAt": 1764230559989,
+      "firstMetricAt": 1764230552046,
+      "lastMetricAt": 1764230559989,
+      "period": "1764230550000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.0": 2370,
+        "vusers.created": 2370,
+        "http.requests": 2367,
+        "plugins.metrics-by-endpoint./members/{{ name }}.errors.ECONNREFUSED": 2366,
+        "errors.ECONNREFUSED": 2366,
+        "vusers.failed": 2366
+      },
+      "rates": {
+        "http.request_rate": 238
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1764230560003,
+      "lastCounterAt": 1764230569999,
+      "firstMetricAt": 1764230560003,
+      "lastMetricAt": 1764230569999,
+      "period": "1764230560000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.0": 3884,
+        "vusers.created": 3884,
+        "http.requests": 3887,
+        "plugins.metrics-by-endpoint./members/{{ name }}.errors.ECONNREFUSED": 3887,
+        "errors.ECONNREFUSED": 3887,
+        "vusers.failed": 3888,
+        "plugins.metrics-by-endpoint./members/{{ name }}.errors.HPE_INVALID_CONSTANT": 1,
+        "errors.HPE_INVALID_CONSTANT": 1
+      },
+      "rates": {
+        "http.request_rate": 391
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1764230570000,
+      "lastCounterAt": 1764230579989,
+      "firstMetricAt": 1764230570000,
+      "lastMetricAt": 1764230579989,
+      "period": "1764230570000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.0": 7051,
+        "vusers.created": 7051,
+        "http.requests": 7051,
+        "plugins.metrics-by-endpoint./members/{{ name }}.errors.ECONNREFUSED": 7051,
+        "errors.ECONNREFUSED": 7051,
+        "vusers.failed": 7051
+      },
+      "rates": {
+        "http.request_rate": 708
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1764230580001,
+      "lastCounterAt": 1764230589989,
+      "firstMetricAt": 1764230580001,
+      "lastMetricAt": 1764230589989,
+      "period": "1764230580000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.0": 15189,
+        "vusers.created": 15189,
+        "http.requests": 15187,
+        "plugins.metrics-by-endpoint./members/{{ name }}.errors.ECONNREFUSED": 15182,
+        "errors.ECONNREFUSED": 15182,
+        "vusers.failed": 15182
+      },
+      "rates": {
+        "http.request_rate": 1521
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1764230590001,
+      "lastCounterAt": 1764230599999,
+      "firstMetricAt": 1764230590001,
+      "lastMetricAt": 1764230599999,
+      "period": "1764230590000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.0": 23651,
+        "vusers.created": 23651,
+        "http.requests": 23652,
+        "plugins.metrics-by-endpoint./members/{{ name }}.errors.ECONNREFUSED": 23621,
+        "errors.ECONNREFUSED": 23621,
+        "vusers.failed": 23621
+      },
+      "rates": {
+        "http.request_rate": 2373
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1764230600000,
+      "lastCounterAt": 1764230609999,
+      "firstMetricAt": 1764230600000,
+      "lastMetricAt": 1764230609999,
+      "period": "1764230600000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "plugins.metrics-by-endpoint./members/{{ name }}.errors.ECONNREFUSED": 7857,
+        "errors.ECONNREFUSED": 7857,
+        "vusers.failed": 7857,
+        "vusers.created_by_name.0": 7820,
+        "vusers.created": 7820,
+        "http.requests": 7821
+      },
+      "rates": {
+        "http.request_rate": 2891
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1764230610000,
+      "lastCounterAt": 1764230613145,
+      "firstMetricAt": 1764230610000,
+      "lastMetricAt": 1764230613145,
+      "period": "1764230610000",
+      "summaries": {},
+      "histograms": {}
+    }
+  ]
+}
